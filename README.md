@@ -90,6 +90,8 @@ virtualization build. Device diagnostics depend on the phone and Android build.
 3. Install and start [Shizuku](https://shizuku.rikka.app/guide/setup/), then authorize
    Aether's connection prompt. Normal terminal and background sessions require it.
    On unrooted devices, restart Shizuku after reboot.
+   For the alternative manager, see [ShizukuPlus setup](docs/RISH.md#shizukuplus-and-manager-selection)
+   and the [October 2026 capability audit](docs/SHIZUKU_PLUS.md).
 4. For diagnostics or Arch, follow the [API companion setup](https://github.com/wallentx/termux-aether-api#setup).
    The app and companion must use matching signing certificates.
 

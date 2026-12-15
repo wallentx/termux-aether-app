@@ -72,6 +72,9 @@ uses the stock package ID; Android requires signing compatibility with any
 existing installation of that package, including installations in other users.
 The separate Plus-provided `rish` and `plus` clients remain available if desired.
 
+The [October 2026 ShizukuPlus audit](SHIZUKU_PLUS.md) documents the drop-in
+signing conflict across Android profiles and the limits of the experimental APIs.
+
 ## Native Linux programs
 
 `rish` supplies Android shell privileges; it does not translate glibc to Bionic.

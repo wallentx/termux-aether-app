@@ -51,12 +51,21 @@
                     android:orientation="horizontal">
                     <ImageButton
                         android:id="@+id/settings_button"
-                        android:layout_width="40dp"
-                        android:layout_height="40dp"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
                         android:src="@drawable/ic_settings"
                         android:background="@null"
                         android:contentDescription="@string/action_open_settings"
                         app:tint="?attr/termuxActivityDrawerImageTint" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/aether_display_button"
+                        style="?android:attr/borderlessButtonStyle"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:minWidth="64dp"
+                        android:text="@string/action_open_aether_display"
+                        android:contentDescription="@string/action_open_aether_display" />
                 </LinearLayout>
 
                 <ListView

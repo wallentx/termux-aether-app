@@ -266,6 +266,8 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
 
         setSettingsButtonView();
 
+        setAetherDisplayButtonView();
+
         setNewSessionButtonView();
 
         setToggleKeyboardView();
@@ -703,6 +705,20 @@ public final class TermuxActivity extends AppCompatActivity implements ServiceCo
         ImageButton settingsButton = findViewById(R.id.settings_button);
         settingsButton.setOnClickListener(v -> {
             ActivityUtils.startActivity(this, new Intent(this, SettingsActivity.class));
+        });
+    }
+
+    private void setAetherDisplayButtonView() {
+        findViewById(R.id.aether_display_button).setOnClickListener(v -> {
+            getDrawer().closeDrawers();
+            Intent displayIntent = new Intent();
+            displayIntent.setClassName(TermuxConstants.TERMUX_API_PACKAGE_NAME,
+                TermuxConstants.TERMUX_API_PACKAGE_NAME + ".activities.ArchVmDisplayActivity");
+            try {
+                startActivity(displayIntent);
+            } catch (ActivityNotFoundException | SecurityException e) {
+                Logger.showToast(this, getString(R.string.error_aether_display_unavailable), true);
+            }
         });
     }
 
